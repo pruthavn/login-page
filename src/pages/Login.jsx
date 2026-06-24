@@ -73,7 +73,7 @@ function Login() {
         </h1>
 
         <p className="text-gray-500 text-center mt-2 text-sm">
-          Hi Dear, Enter your email address and password
+          Hi, Enter your email address and password
         </p>
 
         {/* Email */}
@@ -140,6 +140,15 @@ function Login() {
         >
           Login Now
         </button>
+
+        {/* Additional Button with Link */}
+        < a href="http://localhost:8502" target="_blank" rel="noreferrer">
+          <button
+            className="outline-1 outline-black w-full bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-300 text-black py-3 rounded-full mt-6"
+          >
+            Open EDA Portal
+          </button>
+        </a>
 
         {/* Divider */}
         <div className="flex items-center gap-3 my-6">
